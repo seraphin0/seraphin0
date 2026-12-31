@@ -1,1 +1,0 @@
-[![GitHub profile card](https://githubcard.com/seraphin0.svg?template=profile-instrument-activity)](https://githubcard.com/seraphin0/card?utm_source=github&utm_medium=readme&template=profile-instrument-activity)
